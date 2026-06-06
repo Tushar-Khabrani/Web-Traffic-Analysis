@@ -1,0 +1,72 @@
+{
+  "dataset_shape": [
+    2006,
+    21
+  ],
+  "detected_columns": {
+    "traffic_col": "Page Views",
+    "duration_col": "Avg Session Duration",
+    "bounce_col": "Bounce Rate",
+    "page_col": "Page Path",
+    "source_col": "Source"
+  },
+  "avg_session_duration": 104.94466600199402,
+  "overall_bounce_rate": 44.4431704885344,
+  "peak_day": "Friday",
+  "peak_hour": 14,
+  "peak_month": "2022-08",
+  "top_pages": [
+    {
+      "page": "/contact",
+      "visits": 427
+    },
+    {
+      "page": "/blog",
+      "visits": 417
+    },
+    {
+      "page": "/home",
+      "visits": 400
+    },
+    {
+      "page": "/products",
+      "visits": 384
+    },
+    {
+      "page": "/about",
+      "visits": 378
+    }
+  ],
+  "top_sources": [
+    {
+      "source": "social media",
+      "visits": 415
+    },
+    {
+      "source": "direct",
+      "visits": 413
+    },
+    {
+      "source": "referral",
+      "visits": 407
+    },
+    {
+      "source": "organic search",
+      "visits": 397
+    },
+    {
+      "source": "paid search",
+      "visits": 374
+    }
+  ],
+  "charts": [
+    "daily_traffic_trend.png",
+    "monthly_traffic_trend.png",
+    "weekly_traffic_trend.png",
+    "top_pages.png",
+    "traffic_sources.png",
+    "session_duration.png",
+    "bounce_rate.png",
+    "traffic_heatmap.png"
+  ]
+}
